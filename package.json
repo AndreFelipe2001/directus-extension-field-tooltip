@@ -1,0 +1,23 @@
+{
+  "name": "directus-extension-field-tooltip",
+  "version": "1.0.0",
+  "description": "Extensión de Directus para agregar tooltips a campos en la vista de tabla",
+  "keywords": ["directus", "directus-extension", "tooltip"],
+  "type": "module",
+  "directus:extension": {
+    "type": "display",
+    "path": "dist/index.js",
+    "source": "src/display/index.ts",
+    "host": "^11.0.0"
+  },
+  "scripts": {
+    "build": "directus-extension build",
+    "dev": "directus-extension build -w --no-minify"
+  },
+  "devDependencies": {
+    "@directus/extensions-sdk": "^12.0.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "vue": "^3.4.0"
+  }
+}
